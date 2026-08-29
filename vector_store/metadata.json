@@ -1,0 +1,966 @@
+[
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 16
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 16
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 17
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 17
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 17
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 17
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 18
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 19
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 19
+    },
+    {
+        "source": "data/rag_paper.pdf",
+        "page": 19
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/transformer_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 1
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 2
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 3
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 4
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 5
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 6
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 7
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 8
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 9
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 10
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 11
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 12
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 13
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 14
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 15
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 16
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 16
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 16
+    },
+    {
+        "source": "data/bert_paper.pdf",
+        "page": 16
+    }
+]
